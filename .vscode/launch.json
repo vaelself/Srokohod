@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "🚀 Запустить бота",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "./start.command",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
